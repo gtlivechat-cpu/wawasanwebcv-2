@@ -727,6 +727,82 @@
           "https://aa.usno.navy.mil/faq/RST_defs"
         ]
       ]
+    },
+    {
+      "id": [
+        89501,
+        91000
+      ],
+      "sources": [
+        [
+          "Office of Rail and Road (ORR). Estimates of station usage, Great Britain, 2025–26. Tables 1410 and 1415. Contains public sector information licensed under the Open Government Licence v3.0. © Crown copyright 2026. Selected station estimates, ratios and comparisons calculated by the authors.",
+          "https://dataportal.orr.gov.uk/statistics/usage/estimates-of-station-usage/table-1410-passenger-entries-and-exits-and-interchanges-by-station/",
+          "https://dataportal.orr.gov.uk/statistics/usage/estimates-of-station-usage/table-1415-time-series-of-passenger-entries-and-exits-and-interchanges-by-station/",
+          "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        ],
+        [
+          "ORR. Estimates of station usage, quality and methodology report. National Rail network only.",
+          "https://dataportal.orr.gov.uk/media/1917/station-usage-quality-and-methodology-report.pdf",
+          "https://dataportal.orr.gov.uk/statistics/usage/estimates-of-station-usage/"
+        ]
+      ]
+    },
+    {
+      "id": [
+        91001,
+        91250
+      ],
+      "sources": [
+        [
+          "Natural Resources Canada (NRCan), Fuel Consumption Ratings, plug-in hybrids, matched English and French tables. Contains information licensed under the Open Government Licence – Canada. New calculations using illustrative tariffs, no endorsement.",
+          "https://open.canada.ca/data/en/dataset/98f1a129-f628-4ce4-b24d-6f16bf24dd64",
+          "https://open.canada.ca/en/open-government-licence-canada",
+          "https://open.canada.ca/data/api/3/action/datastore_search?resource_id=8812228b-a6aa-4303-b3d0-66489225120d&limit=5000",
+          "https://open.canada.ca/data/api/3/action/datastore_search?resource_id=fcccabad-e478-45b0-8d34-a25b77028c1d&limit=1000&offset=0"
+        ],
+        [
+          "NRCan. Understanding the tables. Conditions and definitions for blended modes, gasoline operation and 240 V recharge times.",
+          "https://natural-resources.canada.ca/energy-efficiency/transportation-energy-efficiency/personal-vehicles/understanding-tables"
+        ]
+      ]
+    },
+    {
+      "id": [
+        91251,
+        91500
+      ],
+      "sources": [
+        [
+          "RawSpeed contributors, cameras.xml. CC BY-SA 3.0. Source profile selection, mosaic, crop offsets and matrices adapted for numerical exercises. These lessons are shared under CC BY-SA 3.0. No camera images used.",
+          "https://raw.githubusercontent.com/darktable-org/rawspeed/e45d1091f5ed56d8a1485a29d49cc5300af1cfe6/data/cameras.xml",
+          "https://raw.githubusercontent.com/darktable-org/rawspeed/e45d1091f5ed56d8a1485a29d49cc5300af1cfe6/data/README.md",
+          "https://raw.githubusercontent.com/darktable-org/rawspeed/e45d1091f5ed56d8a1485a29d49cc5300af1cfe6/src/librawspeed/metadata/Camera.cpp",
+          "https://creativecommons.org/licenses/by-sa/3.0/"
+        ],
+        [
+          "darktable, coordinate convention for the fallback colour matrix. The exercise is an independent model.",
+          "https://raw.githubusercontent.com/darktable-org/darktable/master/src/imageio/imageio_rawspeed.cc",
+          "https://raw.githubusercontent.com/darktable-org/darktable/master/src/common/colorspaces.c"
+        ],
+        [
+          "W3C CSS Color Module Level 4 and ICC sRGB registry. D65 white and sRGB transfer curve.",
+          "https://www.w3.org/TR/css-color-4/",
+          "https://www.color.org/chardata/rgb/srgb.xalter"
+        ]
+      ]
+    },
+    {
+      "id": [
+        91501,
+        92500
+      ],
+      "sources": [
+        [
+          "Original 9 × 9 exercises, clues and reasoning paths. Independent enumeration of all solutions by prefix search. General nonogram rules and overlap method, Nonograms.org.",
+          "https://www.nonograms.org/instructions",
+          "https://www.nonograms.org/methods"
+        ]
+      ]
     }
   ]
 }
