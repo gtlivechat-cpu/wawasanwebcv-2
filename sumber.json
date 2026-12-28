@@ -618,6 +618,71 @@
           "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors"
         ]
       ]
+    },
+    {
+      "id": [
+        83501,
+        84000
+      ],
+      "sources": [
+        [
+          "US EPA. ENERGY STAR certified commercial refrigerators and freezers, US market listings, dataset wati-2tfp. Data accessed 2026-12-28. Independent examples, no endorsement implied.",
+          "https://data.energystar.gov/api/v3/views/wati-2tfp/export.csv?accessType=DOWNLOAD",
+          "https://www.energystar.gov/products/commercial_refrigerators_freezers"
+        ],
+        [
+          "NIST, Guide for the Use of the International System of Units, Appendix B, length, volume and energy.",
+          "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors"
+        ]
+      ]
+    },
+    {
+      "id": [
+        84001,
+        85500
+      ],
+      "sources": [
+        [
+          "Reagan, J. R., et al. (2024), World Ocean Atlas 2023, NOAA NCEI accession 0270533. Monthly 1991–2020 climate normals, objectively analysed temperature, quarter-degree grid, decav91C0 t01an04 to t12an04. Values at 0, 5, 10, 15 and 20 m. Additional calculations by this publication.",
+          "https://www.ncei.noaa.gov/products/world-ocean-atlas",
+          "https://www.ncei.noaa.gov/data/oceans/woa/WOA23/DATA/temperature/csv/decav91C0/0.25/",
+          "https://www.ncei.noaa.gov/access/world-ocean-atlas-2023/bin/woa23.pl"
+        ],
+        [
+          "Locarnini, R. A., et al. (2024), World Ocean Atlas 2023, Volume 1, Temperature. NOAA Atlas NESDIS 89.",
+          "https://doi.org/10.25923/54bh-1613"
+        ],
+        [
+          "GeoNames cities5000, alternateNamesV2. Place labels, edited for language, and coordinates for reference points. CC BY 4.0.",
+          "https://download.geonames.org/export/dump/",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ],
+        [
+          "GeographicLib, Karney (2013), Algorithms for geodesics. Inverse on WGS 84.",
+          "https://doi.org/10.1007/s00190-012-0578-z",
+          "https://geographiclib.sourceforge.io/"
+        ]
+      ]
+    },
+    {
+      "id": [
+        85501,
+        86500
+      ],
+      "sources": [
+        [
+          "Original 9 × 9 practice problems and solution paths. Each puzzle independently verified for uniqueness using exact cover. General rules only, Nikoli.",
+          "https://www.nikoli.co.jp/en/puzzles/sudoku/"
+        ],
+        [
+          "HoDoKu, solving techniques. Hidden and naked singles, general method definitions only.",
+          "https://hodoku.sourceforge.net/en/tech_singles.php"
+        ],
+        [
+          "Knuth, Donald E. (2000). Dancing Links. Exact cover background. Verification implemented independently.",
+          "https://arxiv.org/abs/cs/0011047"
+        ]
+      ]
     }
   ]
 }
