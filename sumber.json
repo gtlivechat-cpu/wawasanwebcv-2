@@ -2,11 +2,11 @@
   "volume": 2,
   "date": "2026-12-27",
   "info": {
-    "id": "Seleksi, perhitungan dan adaptasi lima bahasa. Sumber setiap artikel tercantum dalam bagian metode. Format paket berupa JSON berisi data zlib dalam Base64.",
-    "en": "Selection, calculations and adaptation in five languages. Each article cites its sources in the methods section. The packages are JSON containing Base64-encoded zlib data.",
-    "ms": "Pemilihan, pengiraan dan penyesuaian lima bahasa. Setiap rencana menyatakan sumber dalam bahagian kaedah. Pakej JSON mengandungi data zlib dalam Base64.",
-    "fr": "Sélection, calculs et adaptation en cinq langues. Chaque article cite ses sources dans la partie méthode. Les fichiers JSON contiennent des données zlib encodées en Base64.",
-    "es": "Selección, cálculos y adaptación en cinco idiomas. Las fuentes se citan en el apartado de método. Los paquetes JSON contienen datos zlib codificados en Base64."
+    "id": "Seleksi, perhitungan dan adaptasi lima bahasa. Sumber setiap artikel tercantum dalam bagian metode. Data .bin berisi empat bita panjang JSON tanpa kompresi (big-endian), disusul JSON UTF-8 terkompresi zlib.",
+    "en": "Selection, calculations and adaptation in five languages. Each article cites its sources in the methods section. Each .bin file contains a four-byte big-endian length for the uncompressed JSON followed by zlib-compressed UTF-8 JSON.",
+    "ms": "Pemilihan, pengiraan dan penyesuaian lima bahasa. Setiap rencana menyatakan sumber dalam bahagian kaedah. Fail .bin bermula dengan panjang JSON asal dalam empat bait (big-endian), diikuti JSON UTF-8 yang dimampatkan dengan zlib.",
+    "fr": "Sélection, calculs et adaptation en cinq langues. Chaque article cite ses sources dans la partie méthode. Chaque fichier .bin commence par la taille du JSON décompressé sur quatre octets (poids fort en premier), suivie du JSON UTF-8 compressé avec zlib.",
+    "es": "Selección, cálculos y adaptación en cinco idiomas. Las fuentes se citan en el apartado de método. Cada archivo .bin comienza con la longitud del JSON sin comprimir en cuatro bytes (orden de mayor a menor peso), seguida del JSON UTF-8 comprimido con zlib."
   },
   "records": [
     {
