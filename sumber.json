@@ -803,6 +803,122 @@
           "https://www.nonograms.org/methods"
         ]
       ]
+    },
+    {
+      "id": [
+        92501,
+        93750
+      ],
+      "sources": [
+        [
+          "World Cube Association, official results export v2.0.2. Event 666, finals f, mean of three m. Only entries with three valid times used in the calculation. Four positions identified by letters. Derived time scenarios.",
+          "https://www.worldcubeassociation.org/export/results/v2/tsv",
+          "The information in this file may be re-published, in whole or in part, as long\nas users are clearly notified of the following:\n\n> This information is based on competition results owned and maintained by the\n> World Cube Assocation, published at https://worldcubeassociation.org/results\n> as of December 28, 2026."
+        ],
+        [
+          "WCA Regulations, 9b2, 9f1, 9f10–11 and 9f13–15. Hypothetical scores below ten minutes, no changes to official results.",
+          "https://www.worldcubeassociation.org/regulations/",
+          "https://www.worldcubeassociation.org/results"
+        ]
+      ]
+    },
+    {
+      "id": [
+        93751,
+        94750
+      ],
+      "sources": [
+        [
+          "NOAA National Centers for Environmental Information. U.S. Climate Normals 1991–2020, Annual/Seasonal, v1.0.1 (2023-04-04). Selected ANN-TMIN PRBOCC, PRBFST, PRBLST and PRBGSL with completeness flag S. Derived timetable examples.",
+          "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/archive/us-climate-normals_1991-2020_v1.0.1_annualseasonal_multivariate_by-station_c20230404.tar.gz",
+          "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/doc/inventory_30yr.txt",
+          "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals"
+        ],
+        [
+          "NOAA NCEI variable definitions and Normals Calculation Methodology 2020, frost-freeze dates and growing season length.",
+          "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/doc/Normals_ANN_Documentation_1991-2020.pdf",
+          "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/doc/Normals_Calculation_Methodology_2020.pdf",
+          "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/doc/Readme_By-Variable_By-Station_Normals_Files.txt"
+        ],
+        [
+          "University of Minnesota Extension, Planting the vegetable garden and Starting seeds indoors. Local considerations, dates not extrapolated.",
+          "https://extension.umn.edu/planting-and-growing-guides/planting-vegetable-garden",
+          "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors"
+        ],
+        [
+          "National Weather Service Northern Indiana, fall frost and freeze terminology.",
+          "https://www.weather.gov/iwx/fallfrostinfo"
+        ],
+        [
+          "GeoNames cities1000. Selected points for place names and distance comparison, CC BY 4.0.",
+          "https://download.geonames.org/export/dump/cities1000.zip",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ]
+      ]
+    },
+    {
+      "id": [
+        94751,
+        95000
+      ],
+      "sources": [
+        [
+          "US EPA, ENERGY STAR Certified Ventilating Fans, bathroom and utility room records, selected numerical fields as of 2026-12-28. Calculations for illustration. No endorsement implied.",
+          "https://data.energystar.gov/api/v3/views/8dv7-nngq/export.csv?accessType=DOWNLOAD",
+          "https://data.energystar.gov/api/views/8dv7-nngq.json"
+        ],
+        [
+          "ENERGY STAR, Ventilation Fans and Key Product Criteria, rating definitions and reference static pressure.",
+          "https://www.energystar.gov/products/ventilation_fans",
+          "https://www.energystar.gov/products/ventilation_fans/key_product_criteria"
+        ],
+        [
+          "NIST, Guide for the Use of the International System of Units, Appendix B.8. Cubic foot per minute conversions.",
+          "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8"
+        ],
+        [
+          "Home Ventilating Institute, bathroom ventilation considerations.",
+          "https://www.hvi.org/resources/publications/bathroom-ventilation/"
+        ]
+      ]
+    },
+    {
+      "id": [
+        95001,
+        95500
+      ],
+      "sources": [
+        [
+          "RAE & ASALE, Glosario de términos gramaticales. Present, imperfect, simple past, future, conditional and non-finite forms.",
+          "https://www.rae.es/gtg/pret%C3%A9rito-imperfecto",
+          "https://www.rae.es/gtg/pret%C3%A9rito-perfecto-simple",
+          "https://www.rae.es/gtg/futuro-simple",
+          "https://www.rae.es/gtg/condicional-simple",
+          "https://www.rae.es/gtg/presente",
+          "https://www.rae.es/gtg/gerundio",
+          "https://www.rae.es/gtg/participio",
+          "https://www.rae.es/gtg/infinitivo"
+        ],
+        [
+          "RAE & ASALE, Diccionario panhispánico de dudas. Pronouns, forms of address, accent marks and participles.",
+          "https://www.rae.es/dpd/voseo",
+          "https://www.rae.es/dpd/t%C3%BA",
+          "https://www.rae.es/dpd/usted",
+          "https://www.rae.es/dpd/re%C3%ADr",
+          "https://www.rae.es/dpd/fre%C3%ADr",
+          "https://www.rae.es/dpd/imprimir",
+          "https://www.rae.es/dpd/describir",
+          "https://www.rae.es/dpd/elegir",
+          "https://www.rae.es/dpd/vosotros",
+          "https://www.rae.es/dpd/tilde"
+        ],
+        [
+          "Conjugation exercises and examples under CC BY-SA 3.0. Selected paradigms checked against UniMorph Spanish, drawn from English Wiktionary contributions. Forms selected for tú, reordered and annotated independently.",
+          "https://github.com/UniMorph/spa",
+          "https://en.wiktionary.org/wiki/Category:Spanish_verbs",
+          "https://creativecommons.org/licenses/by-sa/3.0/"
+        ]
+      ]
     }
   ]
 }
