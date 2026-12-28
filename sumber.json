@@ -1,0 +1,437 @@
+{
+  "volume": 2,
+  "date": "2026-12-27",
+  "info": {
+    "id": "Seleksi, perhitungan dan adaptasi lima bahasa. Sumber setiap artikel tercantum dalam bagian metode. Format paket berupa JSON berisi data zlib dalam Base64.",
+    "en": "Selection, calculations and adaptation in five languages. Each article cites its sources in the methods section. The packages are JSON containing Base64-encoded zlib data.",
+    "ms": "Pemilihan, pengiraan dan penyesuaian lima bahasa. Setiap rencana menyatakan sumber dalam bahagian kaedah. Pakej JSON mengandungi data zlib dalam Base64.",
+    "fr": "Sélection, calculs et adaptation en cinq langues. Chaque article cite ses sources dans la partie méthode. Les fichiers JSON contiennent des données zlib encodées en Base64.",
+    "es": "Selección, cálculos y adaptación en cinco idiomas. Las fuentes se citan en el apartado de método. Los paquetes JSON contienen datos zlib codificados en Base64."
+  },
+  "records": [
+    {
+      "id": [
+        25001,
+        26000
+      ],
+      "sources": [
+        [
+          "US Geological Survey, ANSS Comprehensive Earthquake Catalog (ComCat). doi:10.5066/F7MS3QZH",
+          "https://earthquake.usgs.gov/data/comcat/"
+        ],
+        [
+          "GeoNames, geographical database, cities1000 / cities15000",
+          "https://download.geonames.org/export/dump/",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ],
+        [
+          "IANA Time Zone Database",
+          "https://www.iana.org/time-zones"
+        ]
+      ]
+    },
+    {
+      "id": [
+        26001,
+        30250
+      ],
+      "sources": [
+        [
+          "NASA Exoplanet Archive, Planetary Systems Composite Parameters. Christiansen et al. (2025), doi:10.3847/PSJ/ade3c2.",
+          "https://exoplanetarchive.ipac.caltech.edu/",
+          "This research has made use of the NASA Exoplanet Archive, which is operated by the California Institute of Technology, under contract with the National Aeronautics and Space Administration under the Exoplanet Exploration Program."
+        ]
+      ]
+    },
+    {
+      "id": [
+        30251,
+        33250
+      ],
+      "sources": [
+        [
+          "Openfootball, football.json, d2e7f3a",
+          "https://github.com/openfootball/football.json",
+          "https://creativecommons.org/publicdomain/zero/1.0/"
+        ]
+      ]
+    },
+    {
+      "id": [
+        33251,
+        36250
+      ],
+      "sources": [
+        [
+          "Mart Jürisoo, International football results",
+          "https://github.com/martj42/international_results",
+          "https://creativecommons.org/publicdomain/zero/1.0/"
+        ]
+      ]
+    },
+    {
+      "id": [
+        36251,
+        38250
+      ],
+      "sources": [
+        [
+          "Cricsheet. Contains information from Cricsheet, made available here under the Open Data Commons Attribution License (ODC-By) v1.0.",
+          "https://cricsheet.org/",
+          "https://opendatacommons.org/licenses/by/1-0/"
+        ]
+      ]
+    },
+    {
+      "id": [
+        38251,
+        40750
+      ],
+      "sources": [
+        [
+          "Natural Resources Canada, Fuel consumption ratings. Contains information licensed under the Open Government Licence – Canada.",
+          "https://open.canada.ca/data/en/dataset/98f1a129-f628-4ce4-b24d-6f16bf24dd64",
+          "https://open.canada.ca/en/open-government-licence-canada"
+        ]
+      ]
+    },
+    {
+      "id": [
+        40751,
+        41095
+      ],
+      "sources": [
+        [
+          "Natural Resources Canada, Fuel consumption ratings. Contains information licensed under the Open Government Licence – Canada.",
+          "https://open.canada.ca/data/en/dataset/98f1a129-f628-4ce4-b24d-6f16bf24dd64",
+          "https://open.canada.ca/en/open-government-licence-canada"
+        ]
+      ]
+    },
+    {
+      "id": [
+        41096,
+        42095
+      ],
+      "sources": [
+        [
+          "ENERGY STAR, qbg3-d468",
+          "https://data.energystar.gov/resource/qbg3-d468.json"
+        ]
+      ]
+    },
+    {
+      "id": [
+        42096,
+        42845
+      ],
+      "sources": [
+        [
+          "ENERGY STAR, p5st-her9",
+          "https://data.energystar.gov/resource/p5st-her9.json"
+        ]
+      ]
+    },
+    {
+      "id": [
+        42846,
+        43595
+      ],
+      "sources": [
+        [
+          "ENERGY STAR, rxdj-2c88",
+          "https://data.energystar.gov/resource/rxdj-2c88.json"
+        ]
+      ]
+    },
+    {
+      "id": [
+        43596,
+        43670
+      ],
+      "sources": [
+        [
+          "ENERGY STAR, pd96-rr3d",
+          "https://data.energystar.gov/resource/pd96-rr3d.json"
+        ]
+      ]
+    },
+    {
+      "id": [
+        43671,
+        43710
+      ],
+      "sources": [
+        [
+          "ENERGY STAR, bghd-e2wd",
+          "https://data.energystar.gov/resource/bghd-e2wd.json"
+        ]
+      ]
+    },
+    {
+      "id": [
+        43711,
+        43860
+      ],
+      "sources": [
+        [
+          "ENERGY STAR, 5xn2-dv4h",
+          "https://data.energystar.gov/resource/5xn2-dv4h.json"
+        ]
+      ]
+    },
+    {
+      "id": [
+        43861,
+        43990
+      ],
+      "sources": [
+        [
+          "ENERGY STAR, gaa3-swy6",
+          "https://data.energystar.gov/resource/gaa3-swy6.json"
+        ]
+      ]
+    },
+    {
+      "id": [
+        43991,
+        44027
+      ],
+      "sources": [
+        [
+          "ENERGY STAR, t9u7-4d2j",
+          "https://data.energystar.gov/resource/t9u7-4d2j.json"
+        ]
+      ]
+    },
+    {
+      "id": [
+        44028,
+        44070
+      ],
+      "sources": [
+        [
+          "ENERGY STAR, q8py-6w3f",
+          "https://data.energystar.gov/resource/q8py-6w3f.json"
+        ]
+      ]
+    },
+    {
+      "id": [
+        44071,
+        44459
+      ],
+      "sources": [
+        [
+          "USDA Agricultural Research Service, FoodData Central, Standard Reference Legacy, April 2018",
+          "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+          "https://fdc.nal.usda.gov/"
+        ]
+      ]
+    },
+    {
+      "id": [
+        44460,
+        44598
+      ],
+      "sources": [
+        [
+          "W3C CSS Color Module Level 4",
+          "https://www.w3.org/TR/css-color-4/"
+        ],
+        [
+          "W3C WCAG 2.2",
+          "https://www.w3.org/TR/WCAG22/",
+          "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html"
+        ]
+      ]
+    },
+    {
+      "id": [
+        44599,
+        44659
+      ],
+      "sources": [
+        [
+          "Markus Kuhn, University of Cambridge, International Standard Paper Sizes",
+          "https://www.cl.cam.ac.uk/~mgk25/iso-paper.html"
+        ],
+        [
+          "W3C CSS Paged Media Module Level 3",
+          "https://www.w3.org/TR/css-page-3/"
+        ],
+        [
+          "W3C CSS Values and Units Module Level 3",
+          "https://www.w3.org/TR/css-values-3/#absolute-lengths"
+        ]
+      ]
+    },
+    {
+      "id": [
+        44660,
+        45459
+      ],
+      "sources": [
+        [
+          "Lensfun contributors, lens and camera database, revision 4305b30012fc9fff7fe167dafd140116837be698",
+          "https://github.com/lensfun/lensfun/tree/4305b30012fc9fff7fe167dafd140116837be698/data",
+          "https://creativecommons.org/licenses/by-sa/3.0/",
+          "CC BY-SA 3.0. Extracts, adapted data and derived profile calculations available under the same licence."
+        ]
+      ]
+    },
+    {
+      "id": [
+        45460,
+        46860
+      ],
+      "sources": [
+        [
+          "Google Fonts, open typefaces in the ofl directory, revision d50d12f162efc7bde4ce60f64b03949c56c9f317",
+          "https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl"
+        ],
+        [
+          "HarfBuzz 15.0.0",
+          "https://harfbuzz.github.io/"
+        ]
+      ]
+    },
+    {
+      "id": [
+        46861,
+        48340
+      ],
+      "sources": [
+        [
+          "Tobias et al., AVONET, AVONET1 BirdLife v7 (2022). DOI 10.6084/m9.figshare.16586228.v7",
+          "https://api.figshare.com/v2/articles/16586228/versions/7",
+          "https://api.datacite.org/dois/10.6084/m9.figshare.16586228.v7",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ],
+        [
+          "Gill, F., D. Donsker & P. Rasmussen (eds.), IOC World Bird List 15.2 (2026), Multiling IOC 15.2.xlsx. DOI 10.14344/IOC.ML.15.2",
+          "https://creativecommons.org/licenses/by/3.0/"
+        ]
+      ]
+    },
+    {
+      "id": [
+        48341,
+        48590
+      ],
+      "sources": [
+        [
+          "Lensfun contributors, lens and camera database, revision 4305b30012fc9fff7fe167dafd140116837be698",
+          "https://github.com/lensfun/lensfun/tree/4305b30012fc9fff7fe167dafd140116837be698/data",
+          "https://creativecommons.org/licenses/by-sa/3.0/",
+          "CC BY-SA 3.0. Extracts, adapted data and derived profile calculations available under the same licence."
+        ],
+        [
+          "RawSpeed contributors, cameras.xml, revision e45d1091f5ed56d8a1485a29d49cc5300af1cfe6",
+          "https://github.com/darktable-org/rawspeed/blob/e45d1091f5ed56d8a1485a29d49cc5300af1cfe6/data/cameras.xml",
+          "https://creativecommons.org/licenses/by-sa/3.0/",
+          "CC BY-SA 3.0. The camera profile data have been selected, combined and adapted under the same licence."
+        ]
+      ]
+    },
+    {
+      "id": [
+        48591,
+        48814
+      ],
+      "sources": [
+        [
+          "Eclipse Predictions by Fred Espenak (NASA's GSFC)",
+          "https://eclipse.gsfc.nasa.gov/SEcat5/SE2001-2100.html",
+          "https://eclipse.gsfc.nasa.gov/SEcat5/SE1901-2000.html",
+          "https://eclipse.gsfc.nasa.gov/SEcat5/SE2101-2200.html"
+        ],
+        [
+          "Eclipse Predictions by Fred Espenak and Jean Meeus (NASA's GSFC)",
+          "https://eclipse.gsfc.nasa.gov/SEcat5/SEcatkey.html",
+          "https://eclipse.gsfc.nasa.gov/SEsaros/SEsaros.html"
+        ],
+        [
+          "NASA, Solar Eclipse Safety",
+          "https://science.nasa.gov/eclipses/safety/"
+        ]
+      ]
+    },
+    {
+      "id": [
+        48815,
+        49160
+      ],
+      "sources": [
+        [
+          "David Nash, Astronexus, HYG v4.1",
+          "https://github.com/astronexus/HYG-Database/tree/main/hyg",
+          "https://creativecommons.org/licenses/by-sa/4.0/",
+          "CC BY-SA 4.0. Selected stellar data, adapted profiles and derived comparisons distributed under the same licence."
+        ]
+      ]
+    },
+    {
+      "id": [
+        49161,
+        49510
+      ],
+      "sources": [
+        [
+          "Messager, M.L., Lehner, B., Grill, G., Nedeva, I., Schmitt, O. (2016). Estimating the volume and age of water stored in global lakes using a geo-statistical approach. Nature Communications 7, 13603. doi: 10.1038/ncomms13603. HydroLAKES v1.0 © the authors, 2016.",
+          "https://www.hydrosheds.org/products/hydrolakes",
+          "https://api.crossref.org/works/10.1038/ncomms13603",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ]
+      ]
+    },
+    {
+      "id": [
+        49511,
+        49860
+      ],
+      "sources": [
+        [
+          "Global Volcanism Program, 2026. Volcanoes of the World (v. 5.4.2, 23 Dec 2026). Distributed by Smithsonian Institution, compiled by Venzke, E. DOI 10.5479/si.GVP.VOTW5-2026.5.4",
+          "https://volcano.si.edu/gvp_cite.cfm",
+          "https://volcano.si.edu/database/list_volcano_holocene_excel.cfm",
+          "https://volcano.si.edu/database/webservices.cfm",
+          "Smithsonian_VOTW_Holocene_Eruptions. Selected confirmed eruption starts, 1001–2025.",
+          "https://creativecommons.org/publicdomain/zero/1.0/"
+        ]
+      ]
+    },
+    {
+      "id": [
+        49861,
+        50000
+      ],
+      "sources": [
+        [
+          "BIPM, The International System of Units (SI), 9th edition",
+          "https://www.bipm.org/en/publications/si-brochure"
+        ],
+        [
+          "NIST, SI Units – Mass",
+          "https://www.nist.gov/pml/owm/si-units-mass"
+        ],
+        [
+          "NIST, SI Units – Length",
+          "https://www.nist.gov/pml/owm/si-units-length"
+        ],
+        [
+          "NIST, SI Units – Volume",
+          "https://www.nist.gov/pml/owm/si-units-volume"
+        ],
+        [
+          "NIST, SI Units – Time",
+          "https://www.nist.gov/pml/owm/si-units-time"
+        ],
+        [
+          "NIST, Prefixes for binary multiples",
+          "https://physics.nist.gov/cuu/Units/binary.html"
+        ]
+      ]
+    }
+  ]
+}
