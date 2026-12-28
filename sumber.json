@@ -528,6 +528,96 @@
           "https://dev.hsl.fi/citybikes/od-trips-2025/2025-09.csv"
         ]
       ]
+    },
+    {
+      "id": [
+        80501,
+        81000
+      ],
+      "sources": [
+        [
+          "KanjiVG © 2009/2010/2011 Ulrich Apel. KanjiVG paths adapted into normalised absolute cubic strokes and a sequential study diagram. Original and adapted diagrams licensed under Creative Commons Attribution-ShareAlike 3.0 Unported.",
+          "https://kanjivg.tagaini.net/",
+          "https://creativecommons.org/licenses/by-sa/3.0/",
+          "https://github.com/KanjiVG/kanjivg/tree/9b39713b8901dbd8ac7fc69d27935168e3e44553/kanji"
+        ],
+        [
+          "Japanese vocabulary and original short exercises. Selected spellings and readings cross-checked against EDRDG JMdict, stroke counts against KANJIDIC2.",
+          "https://www.edrdg.org/jmdict/j_jmdict.html",
+          "https://www.edrdg.org/wiki/index.php/KANJIDIC_Project"
+        ],
+        [
+          "Unicode Han characters.",
+          "https://www.unicode.org/charts/PDF/U4E00.pdf"
+        ]
+      ]
+    },
+    {
+      "id": [
+        81001,
+        81250
+      ],
+      "sources": [
+        [
+          "Natural Resources Canada, Fuel consumption ratings. Battery-electric vehicles 2012–2027, release dated 23 December 2026. Contains information licensed under the Open Government Licence – Canada. Independent calculations.",
+          "https://open.canada.ca/data/en/dataset/98f1a129-f628-4ce4-b24d-6f16bf24dd64",
+          "https://open.canada.ca/en/open-government-licence-canada",
+          "https://open.canada.ca/data/api/3/action/datastore_search?resource_id=026e45b4-eb63-451f-b34f-d9308ea3a3d9&limit=1000&offset=0",
+          "https://open.canada.ca/data/api/3/action/datastore_search?resource_id=026e45b4-eb63-451f-b34f-d9308ea3a3d9&limit=1000&offset=1000",
+          "https://open.canada.ca/data/api/3/action/datastore_search?resource_id=0b0f5a42-b00b-4b6a-9185-4d4de1424801&limit=1000&offset=0",
+          "https://open.canada.ca/data/api/3/action/datastore_search?resource_id=0b0f5a42-b00b-4b6a-9185-4d4de1424801&limit=1000&offset=1000"
+        ],
+        [
+          "Natural Resources Canada. Understanding the tables. Combined use, ranges and full recharge time at 240 V.",
+          "https://natural-resources.canada.ca/energy-efficiency/transportation-energy-efficiency/personal-vehicles/understanding-tables"
+        ]
+      ]
+    },
+    {
+      "id": [
+        81251,
+        82500
+      ],
+      "sources": [
+        [
+          "World Cube Association, results database v2.0.2. 2×2×2 (222), first round type 1 and finals type f, format a. A and B identified only by their positions.",
+          "https://www.worldcubeassociation.org/export/results",
+          "The information in this file may be re-published, in whole or in part, as long\nas users are clearly notified of the following:\n\n> This information is based on competition results owned and maintained by the\n> World Cube Assocation, published at https://worldcubeassociation.org/results\n> as of December 28, 2026."
+        ],
+        [
+          "World Cube Association Regulations, Article 9, scoring and ranking. Values here limited to completed timed attempts.",
+          "https://www.worldcubeassociation.org/regulations/",
+          "https://www.worldcubeassociation.org/results"
+        ]
+      ]
+    },
+    {
+      "id": [
+        82501,
+        83500
+      ],
+      "sources": [
+        [
+          "The Metropolitan Museum of Art, New York. Open Access MetObjects.csv, public domain metadata (CC0 1.0). Object ID, object number, type, culture, dating fields, materials, tags, published dimensions. Study diagrams and comparison calculations prepared independently.",
+          "https://github.com/metmuseum/openaccess",
+          "https://www.metmuseum.org/hubs/open-access",
+          "https://creativecommons.org/publicdomain/zero/1.0/"
+        ],
+        [
+          "Victoria and Albert Museum, An A–Z of Ceramics. Terms for materials and decoration.",
+          "https://www.vam.ac.uk/articles/a-z-of-ceramics"
+        ],
+        [
+          "Encyclopaedia Britannica, ceramic bodies.",
+          "https://www.britannica.com/art/porcelain",
+          "https://www.britannica.com/art/stoneware",
+          "https://www.britannica.com/art/earthenware"
+        ],
+        [
+          "National Institute of Standards and Technology, SI unit conversions.",
+          "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors"
+        ]
+      ]
     }
   ]
 }
