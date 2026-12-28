@@ -1,6 +1,6 @@
 {
   "volume": 2,
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "info": {
     "id": "Seleksi, perhitungan dan adaptasi lima bahasa. Sumber setiap artikel tercantum dalam bagian metode. Data .bin berisi empat bita panjang JSON tanpa kompresi (big-endian), disusul JSON UTF-8 terkompresi zlib.",
     "en": "Selection, calculations and adaptation in five languages. Each article cites its sources in the methods section. Each .bin file contains a four-byte big-endian length for the uncompressed JSON followed by zlib-compressed UTF-8 JSON.",
@@ -430,6 +430,46 @@
         [
           "NIST, Prefixes for binary multiples",
           "https://physics.nist.gov/cuu/Units/binary.html"
+        ]
+      ]
+    },
+    {
+      "id": [
+        75001,
+        76000
+      ],
+      "sources": [
+        [
+          "JPL Solar System Dynamics, DE421. Topocentric apparent solar centre, WGS 84 at zero ellipsoidal height, no refraction. Computed with Skyfield 1.55.",
+          "https://ssd.jpl.nasa.gov/planets/eph_export.html",
+          "https://rhodesmill.org/skyfield/almanac.html"
+        ],
+        [
+          "GeoNames, cities5000, alternateNamesV2. Localised labels and geographic coordinates. CC BY 4.0.",
+          "https://download.geonames.org/export/dump/",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ],
+        [
+          "IANA Time Zone Database 2026f.",
+          "https://www.iana.org/time-zones",
+          "https://data.iana.org/time-zones/releases/tzdata2026f.tar.gz"
+        ],
+        [
+          "U.S. Naval Observatory. The equation of time and true solar time.",
+          "https://aa.usno.navy.mil/faq/eqtime"
+        ]
+      ]
+    },
+    {
+      "id": [
+        76001,
+        77500
+      ],
+      "sources": [
+        [
+          "U.S. Department of Transportation, Bureau of Transportation Statistics (BTS), Reporting Carrier On-Time Performance, December 2025. Domestic scheduled services reported in the original flight-level file, grouped by airport pair. Arrival thresholds and quantiles calculated separately for each direction.",
+          "https://www.transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2025_12.zip",
+          "https://www.bts.gov/topics/airlines-and-airports/airline-time-performance-and-causes-flight-delays"
         ]
       ]
     }
