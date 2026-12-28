@@ -683,6 +683,50 @@
           "https://arxiv.org/abs/cs/0011047"
         ]
       ]
+    },
+    {
+      "id": [
+        86501,
+        88000
+      ],
+      "sources": [
+        [
+          "Mart Jürisoo, International football results, results.csv, CC0 1.0. Men’s matches in the archive from 1998 to 2025, extra time included, shoot-outs excluded. Team order, categories, tables and calculations adapted. Git blob 7628fbcc21e437c27826c53799a0d5d8fe4d0081.",
+          "https://github.com/martj42/international_results",
+          "https://creativecommons.org/publicdomain/zero/1.0/"
+        ],
+        [
+          "World Football Elo Ratings, historical scores used only to check dates and scores. No ratings used.",
+          "https://www.eloratings.net/"
+        ]
+      ]
+    },
+    {
+      "id": [
+        88001,
+        89500
+      ],
+      "sources": [
+        [
+          "JPL DE421, topocentric apparent positions via Skyfield 1.55. Geometric horizon, zero ellipsoidal height and refraction omitted. Planetary system barycentres for Jupiter and Saturn. Independently computed with Astropy for verification.",
+          "https://ssd.jpl.nasa.gov/planets/eph_export.html",
+          "https://rhodesmill.org/skyfield/positions.html"
+        ],
+        [
+          "GeoNames, cities5000, alternateNamesV2. Localised labels and geographic coordinates. CC BY 4.0.",
+          "https://download.geonames.org/export/dump/",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ],
+        [
+          "IANA Time Zone Database 2026f.",
+          "https://www.iana.org/time-zones",
+          "https://data.iana.org/time-zones/releases/tzdata2026f.tar.gz"
+        ],
+        [
+          "U.S. Naval Observatory. Definitions of twilight and astronomical coordinates.",
+          "https://aa.usno.navy.mil/faq/RST_defs"
+        ]
+      ]
     }
   ]
 }
