@@ -472,6 +472,62 @@
           "https://www.bts.gov/topics/airlines-and-airports/airline-time-performance-and-causes-flight-delays"
         ]
       ]
+    },
+    {
+      "id": [
+        77501,
+        79000
+      ],
+      "sources": [
+        [
+          "SABR, The Lahman Baseball Database 1871–2025, © 1996–2025 SABR, donated by Sean Lahman. Selected numerical data and calculations adapted under CC BY-SA 3.0 Unported.",
+          "https://sabr.org/lahman-database/",
+          "https://creativecommons.org/licenses/by-sa/3.0/"
+        ],
+        [
+          "Lahman Baseball Database. Attribution, player seasons and team labels, Lahman R package via Rdatasets.",
+          "https://sabr.box.com/shared/static/qtgh1olzcaauz5x234wqx8huixizff8l.txt",
+          "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/Lahman/Pitching.csv"
+        ],
+        [
+          "MLB Glossary. Innings pitched, earned run average.",
+          "https://www.mlb.com/glossary/standard-stats/innings-pitched",
+          "https://www.mlb.com/glossary/standard-stats/earned-run-average"
+        ],
+        [
+          "MLB Glossary. WHIP, batters faced and strikeouts.",
+          "https://www.mlb.com/glossary/standard-stats/walks-and-hits-per-inning-pitched",
+          "https://www.mlb.com/glossary/standard-stats/batters-faced",
+          "https://www.mlb.com/glossary/standard-stats/strikeout"
+        ]
+      ]
+    },
+    {
+      "id": [
+        79001,
+        80500
+      ],
+      "sources": [
+        [
+          "Source: City bike stations’ Origin-Destination (OD) data. The maintainer of the dataset is Helsingin seudun liikenne HSL and the original author is City Bike Finland. The dataset was accessed via Helsinki Region Infoshare and HSL on 28.12.2026 under Creative Commons Attribution 4.0. Filtered samples, counts, percentiles and illustrations are our own adaptations.",
+          "https://hri.fi/data/en_GB/dataset/helsingin-ja-espoon-kaupunkipyorilla-ajatut-matkat",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ],
+        [
+          "City Bike Finland, May and June 2025 OD files.",
+          "https://dev.hsl.fi/citybikes/od-trips-2025/2025-05.csv",
+          "https://dev.hsl.fi/citybikes/od-trips-2025/2025-06.csv"
+        ],
+        [
+          "City Bike Finland, July and August 2025 OD files.",
+          "https://dev.hsl.fi/citybikes/od-trips-2025/2025-07.csv",
+          "https://dev.hsl.fi/citybikes/od-trips-2025/2025-08.csv"
+        ],
+        [
+          "City Bike Finland, September 2025 OD file.",
+          "https://dev.hsl.fi/citybikes/od-trips-2025/2025-09.csv"
+        ]
+      ]
     }
   ]
 }
