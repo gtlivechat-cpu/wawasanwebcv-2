@@ -1,6 +1,6 @@
 {
   "volume": 2,
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "info": {
     "id": "Seleksi, perhitungan dan adaptasi lima bahasa. Sumber setiap artikel tercantum dalam bagian metode. Data .bin berisi empat bita panjang JSON tanpa kompresi (big-endian), disusul JSON UTF-8 terkompresi zlib.",
     "en": "Selection, calculations and adaptation in five languages. Each article cites its sources in the methods section. Each .bin file contains a four-byte big-endian length for the uncompressed JSON followed by zlib-compressed UTF-8 JSON.",
@@ -1055,6 +1055,187 @@
           "https://xlinux.nist.gov/dads/HTML/breadthfirst.html",
           "https://algs4.cs.princeton.edu/41graph/",
           "https://docs.scipy.org/doc/scipy/reference/generated/scipy.sparse.csgraph.floyd_warshall.html"
+        ]
+      ]
+    },
+    {
+      "id": [
+        98501,
+        98750
+      ],
+      "sources": [
+        [
+          "Original untimed chord exercises. Standard six-string tuning, Fender, Standard Tuning, How EADGBE Came to Be.",
+          "https://www.fender.com/articles/setup/standard-tuning-how-eadgbe-came-to-be",
+          "https://www.fender.com/articles/maintenance/how-to-tune-a-guitar"
+        ],
+        [
+          "Open Music Theory, triads, seventh chords and pitch class. Used as theory references.",
+          "https://viva.pressbooks.pub/openmusictheory/chapter/triads/",
+          "https://viva.pressbooks.pub/openmusictheory/chapter/seventh-chords/",
+          "https://viva.pressbooks.pub/openmusictheory/chapter/pitch-and-pitch-class/"
+        ],
+        [
+          "UNSW Music Acoustics, note names and pitch-frequency relationship in equal temperament. Calculations use A4 at 440 Hz.",
+          "https://www.phys.unsw.edu.au/jw/notes.html"
+        ]
+      ]
+    },
+    {
+      "id": [
+        98751,
+        99000
+      ],
+      "sources": [
+        [
+          "Original untimed chord exercises. High G reentrant tuning, Fender, How to Tune a Ukulele and Brett McQueen, Ukulele Tricks.",
+          "https://www.fender.com/articles/how-to/how-to-tune-a-ukulele",
+          "https://ukuleletricks.com/ukulele-tuning/"
+        ],
+        [
+          "Open Music Theory, triads, seventh chords and pitch class. Used as theory references.",
+          "https://viva.pressbooks.pub/openmusictheory/chapter/triads/",
+          "https://viva.pressbooks.pub/openmusictheory/chapter/seventh-chords/",
+          "https://viva.pressbooks.pub/openmusictheory/chapter/pitch-and-pitch-class/"
+        ],
+        [
+          "UNSW Music Acoustics, note names and pitch-frequency relationship in equal temperament. Calculations use A4 at 440 Hz.",
+          "https://www.phys.unsw.edu.au/jw/notes.html"
+        ]
+      ]
+    },
+    {
+      "id": [
+        99001,
+        99250
+      ],
+      "sources": [
+        [
+          "Original CSSOM measurements and independent CSS declaration comparison. Chromium 156.0.8078.79. MDN API guides.",
+          "https://developer.mozilla.org/en-US/docs/Web/API/CSS/supports_static",
+          "https://developer.mozilla.org/en-US/docs/Web/API/Window/getComputedStyle"
+        ],
+        [
+          "MDN CSS reference and CSS cascade, inheritance, unset, initial and inherit.",
+          "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties",
+          "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascade/Introduction",
+          "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascade/Inheritance",
+          "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/unset",
+          "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/initial",
+          "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/inherit"
+        ],
+        [
+          "MDN data 2.39.0 + browser-compat-data 8.1.14. CC0 1.0. Property classification, standardization and inheritance fields.",
+          "https://registry.npmjs.org/mdn-data/-/mdn-data-2.39.0.tgz",
+          "https://registry.npmjs.org/@mdn/browser-compat-data/-/browser-compat-data-8.1.14.tgz"
+        ],
+        [
+          "W3C CSS module index, cascade, CSSOM and logical properties.",
+          "https://www.w3.org/TR/CSS/#properties",
+          "https://www.w3.org/TR/css-cascade-5/",
+          "https://www.w3.org/TR/cssom-1/",
+          "https://www.w3.org/TR/css-logical-1/"
+        ],
+        [
+          "W3C style modules for practical exercises. Transforms, layout, masking, backgrounds and units.",
+          "https://www.w3.org/TR/css-transforms-1/",
+          "https://www.w3.org/TR/css-flexbox-1/",
+          "https://www.w3.org/TR/css-grid-2/",
+          "https://www.w3.org/TR/css-masking-1/",
+          "https://www.w3.org/TR/css-backgrounds-3/",
+          "https://www.w3.org/TR/css-values-4/"
+        ],
+        [
+          "W3C painting, typography, scrolling and color.",
+          "https://www.w3.org/TR/SVG2/painting.html",
+          "https://www.w3.org/TR/css-text-3/",
+          "https://www.w3.org/TR/css-fonts-4/",
+          "https://www.w3.org/TR/css-scroll-snap-1/",
+          "https://www.w3.org/TR/css-color-4/"
+        ],
+        [
+          "W3C containment, fragmentation, interaction, timing and columns.",
+          "https://www.w3.org/TR/css-contain-2/",
+          "https://www.w3.org/TR/css-break-3/",
+          "https://www.w3.org/TR/css-ui-4/",
+          "https://www.w3.org/TR/css-animations-1/",
+          "https://www.w3.org/TR/css-transitions-1/",
+          "https://www.w3.org/TR/css-multicol-1/"
+        ]
+      ]
+    },
+    {
+      "id": [
+        99251,
+        99500
+      ],
+      "sources": [
+        [
+          "Original simulated examples with independent arithmetic and formula checks. Microsoft Support, Excel functions, formula notation and cell references.",
+          "https://support.microsoft.com/en-us/office/excel-functions-alphabetical-b3944572-255d-4efb-bb96-c6d90033e188",
+          "https://support.microsoft.com/en-us/office/statistical-functions-reference-624dac86-a375-4435-bc25-76d659719ffd",
+          "https://support.microsoft.com/en-us/office/switch-between-relative-absolute-and-mixed-references-dfec08cd-ae65-4f56-839e-5f0d8d0baca9",
+          "https://support.microsoft.com/en-us/office/overview-of-formulas-in-excel-ecfdc708-9162-49e8-b993-c311f47ca173"
+        ],
+        [
+          "Microsoft Support, descriptive statistics and order statistics in Excel.",
+          "https://support.microsoft.com/en-us/excel/functions/avedev-function",
+          "https://support.microsoft.com/en-us/excel/functions/average-function",
+          "https://support.microsoft.com/en-us/excel/functions/large-function",
+          "https://support.microsoft.com/en-us/excel/functions/max-function",
+          "https://support.microsoft.com/en-us/excel/functions/median-function",
+          "https://support.microsoft.com/en-us/excel/functions/min-function",
+          "https://support.microsoft.com/en-us/excel/functions/quartile-function",
+          "https://support.microsoft.com/en-us/excel/functions/small-function",
+          "https://support.microsoft.com/en-us/excel/functions/stdevp-function"
+        ],
+        [
+          "Microsoft Support, numeric aggregates and operators.",
+          "https://support.microsoft.com/en-us/excel/functions/abs-function",
+          "https://support.microsoft.com/en-us/excel/functions/count-function",
+          "https://support.microsoft.com/en-us/excel/functions/sqrt-function",
+          "https://support.microsoft.com/en-us/excel/functions/sum-function",
+          "https://support.microsoft.com/en-us/excel/functions/sumproduct-function",
+          "https://support.microsoft.com/en-us/excel/functions/sumsq-function"
+        ],
+        [
+          "NIST/SEMATECH e-Handbook of Statistical Methods. Measures of location, scale and percentile conventions.",
+          "https://www.itl.nist.gov/div898/handbook/eda/section3/eda351.htm",
+          "https://www.itl.nist.gov/div898/handbook/eda/section3/eda356.htm",
+          "https://www.itl.nist.gov/div898/handbook/prc/section2/prc262.htm"
+        ]
+      ]
+    },
+    {
+      "id": [
+        99501,
+        100000
+      ],
+      "sources": [
+        [
+          "Original example sentences, contextual glosses and exercises. National Institute of Korean Language, Korean-English Learners’ Dictionary, for further study.",
+          "https://krdict.korean.go.kr/eng/mainAction"
+        ],
+        [
+          "The Unicode Standard 16.0, chapters 3.12 and 18, and Unicode Korean FAQ. Original computations for modern Hangul.",
+          "https://www.unicode.org/versions/Unicode16.0.0/core-spec/chapter-3/",
+          "https://www.unicode.org/versions/Unicode16.0.0/core-spec/chapter-18/",
+          "https://www.unicode.org/faq/korean.html"
+        ],
+        [
+          "Korean particles, reading guides by 90 Day Korean and How to Study Korean.",
+          "https://www.90daykorean.com/korean-particles/",
+          "https://www.howtostudykorean.com/unit1/unit-1-lessons-1-8/unit-1-lesson-1/"
+        ],
+        [
+          "Independent two-set QWERTY input sequences checked against libhangul 0.2.0, keyboard 2 and default combination data. No keyboard software included.",
+          "https://raw.githubusercontent.com/libhangul/libhangul/master/data/keyboards/hangul-keyboard-2.xml.template",
+          "https://raw.githubusercontent.com/libhangul/libhangul/master/data/keyboards/hangul-combination-default.xml"
+        ],
+        [
+          "Headword cross-checks only. Korean spellchecker 0.7.94 and Korean entries via Kaikki.org (Wiktionary contributors, Wiktextract). No copied example sentences or dictionary definitions.",
+          "https://raw.githubusercontent.com/spellcheck-ko/hunspell-dict-ko/master/README.md",
+          "https://kaikki.org/dictionary/Korean/"
         ]
       ]
     }
