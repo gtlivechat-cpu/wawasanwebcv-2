@@ -1323,6 +1323,83 @@
           "https://www.rolandgarros.com/en-us/results/SM"
         ]
       ]
+    },
+    {
+      "id": [
+        127501,
+        128500
+      ],
+      "sources": [
+        [
+          "Institute of Museum and Library Services, Public Libraries Survey FY 2014, public use data, administrative entities. Variables HRS_OPEN, VISITS, REGBOR, TOTCIR, TOTPRO, KIDPRO, YAPRO, TOTATTEN, KIDATTEN, YAATTEN. Matched pairs in the same state and reporting dates with visit counts within 12% of the smaller count. Non-imputed values and dates only. Selection for teaching, not a national sample.",
+          "https://www.imls.gov/research-evaluation/surveys/public-libraries-survey-pls",
+          "https://www.imls.gov/sites/default/files/pls_fy2014_data_files_csv.zip",
+          "https://www.imls.gov/sites/default/files/fy2014_pls_data_file_documentation.pdf"
+        ],
+        [
+          "IMLS, Public Libraries, Kaggle, CC0. Cross-check of the ten fields, dates and names. Calculations and interactive examples created from the published figures.",
+          "https://www.kaggle.com/datasets/imls/public-libraries"
+        ]
+      ]
+    },
+    {
+      "id": [
+        128501,
+        129000
+      ],
+      "sources": [
+        [
+          "Davis Nyagami. Chocolate bar ratings 2022, Kaggle, CC0. Original data by Brady Brelinski, Flavors of Cacao. Selected factual fields only, checked against the archive. REF is a filing reference and can repeat. Names and historical percentages identify observations, not endorsements. No ratings, tasting notes or images reproduced.",
+          "https://www.kaggle.com/datasets/nyagami/chocolate-bar-ratings-2022",
+          "https://flavorsofcacao.com/chocolate_database.html",
+          "https://flavorsofcacao.com/database_w_REF.html"
+        ],
+        [
+          "International Cocoa Organization, Processing Cocoa and Harvesting & Post-harvest. Good Food, Chocolate. For the difference between total cocoa content and component proportions see also P. P. Greweling, Chocolates & Confections, Wiley, 2007, p. 31. All mass balances, target percentages and blending exercises are original hypothetical calculations.",
+          "https://www.icco.org/processing-cocoa/",
+          "https://www.icco.org/harvesting-post-harvest-new/",
+          "https://www.bbcgoodfood.com/glossary/chocolate-glossary"
+        ]
+      ]
+    },
+    {
+      "id": [
+        129001,
+        130000
+      ],
+      "sources": [
+        [
+          "Sheldon Brown and John Allen, Cyclecomputer Calibration. ISO sizes and example circumference values from Group F (mm). Circumference varies. Tire Sizing and the Garmin Edge 530 manual for context. No claims of exact dimensions or agreement between calculators.",
+          "https://www.sheldonbrown.com/cyclecomputer-calibration.html",
+          "https://www.sheldonbrown.com/tire-sizing.html",
+          "https://www8.garmin.com/manuals/webhelp/edge530/EN-US/GUID-DB0BC20A-DADF-41EB-A61C-14BEC158B43C.html"
+        ],
+        [
+          "Sheldon Brown, Gain Ratios, development and gear inches. BikeRadar, bicycle gearing and cadence. BikeCalc, speed at cadence. Hypothetical direct chain-drive examples, not compatibility advice or measured rides.",
+          "https://www.sheldonbrown.com/gain.html",
+          "https://www.sheldonbrown.com/gear-calc.html",
+          "https://www.bikeradar.com/advice/buyers-guides/bike-gears",
+          "https://www.bikeradar.com/advice/skills/what-is-cycling-cadence",
+          "https://www.bikecalc.com/archives/speeds-at-cadence.html"
+        ]
+      ]
+    },
+    {
+      "id": [
+        130001,
+        130500
+      ],
+      "sources": [
+        [
+          "Original 3×3 starting arrangements, walkthroughs, guided board and computations. Complete reverse breadth-first search of 181440 reachable positions. Distances, counts, parity, adjacent choices and all recommended steps independently recalculated. No imported levels, artwork or code."
+        ],
+        [
+          "General mechanics, Manhattan distance, inversions and breadth-first traversal. Princeton COS 226, Slider Puzzle and Algorithms, section 4.1. MathWorld on the taxicab metric.",
+          "https://www.cs.princeton.edu/courses/archive/spring21/cos226/assignments/8puzzle/specification.php",
+          "https://algs4.cs.princeton.edu/41graph/",
+          "https://mathworld.wolfram.com/TaxicabMetric.html"
+        ]
+      ]
     }
   ]
 }
