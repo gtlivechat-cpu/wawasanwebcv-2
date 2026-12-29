@@ -1400,6 +1400,123 @@
           "https://mathworld.wolfram.com/TaxicabMetric.html"
         ]
       ]
+    },
+    {
+      "id": [
+        130501,
+        131000
+      ],
+      "sources": [
+        [
+          "Amal Salilan, MotoGP Result Dataset, FILTERED_ROWS.csv (CC0). Race classifications for 2009–2021 individually cross-checked against the MotoGP timing archive. Select year, event code and class. Only timing facts used. Lap averages and comparisons calculated here.",
+          "https://www.kaggle.com/datasets/amalsalilan/motogpresultdataset",
+          "https://www.motogp.com/en/gp-results",
+          "https://resources.motogp.com/files/results/2021/STY/MotoGP/RAC/Classification.pdf",
+          "https://resources.motogp.com/files/results/2019/GBR/MotoGP/RAC/Classification.pdf",
+          "https://resources.motogp.com/files/results/2017/CAT/Moto2/RAC/Classification.pdf",
+          "https://resources.motogp.com/files/results/2015/ARG/Moto3/RAC/Classification.pdf",
+          "https://resources.motogp.com/files/results/2012/ARA/Moto2/RAC/Classification.pdf",
+          "https://resources.motogp.com/files/results/2009/AUS/125cc/RAC/Classification.pdf"
+        ]
+      ]
+    },
+    {
+      "id": [
+        131001,
+        131500
+      ],
+      "sources": [
+        [
+          "Cup of Excellence, Alliance for Coffee Excellence. Individual country-year award tables, integer ranks only. Scores, region, variety, processing label and listed weight in kg. Numerical records compared with Luis Ernesto García’s Specialty Coffee Cup of Excellence compilation. All reserve, roast, packing and brewing scenarios are hypothetical.",
+          "https://www.kaggle.com/datasets/luisernestogarca/specialty-coffee-cup-of-excellence-2021-2023",
+          "https://allianceforcoffeeexcellence.org/brazil-2021/",
+          "https://allianceforcoffeeexcellence.org/brazil-2022/",
+          "https://allianceforcoffeeexcellence.org/colombia-2021/",
+          "https://allianceforcoffeeexcellence.org/costa-rica-2021/",
+          "https://allianceforcoffeeexcellence.org/costa-rica-2022/",
+          "https://allianceforcoffeeexcellence.org/costa-rica-2023/",
+          "https://allianceforcoffeeexcellence.org/ecuador-2021/",
+          "https://allianceforcoffeeexcellence.org/ecuador-2022/",
+          "https://allianceforcoffeeexcellence.org/el-salvador-2021/",
+          "https://allianceforcoffeeexcellence.org/el-salvador-2022/",
+          "https://allianceforcoffeeexcellence.org/el-salvador-2023/",
+          "https://allianceforcoffeeexcellence.org/ethiopia-2021/",
+          "https://allianceforcoffeeexcellence.org/ethiopia-2022/",
+          "https://allianceforcoffeeexcellence.org/guatemala-2021/",
+          "https://allianceforcoffeeexcellence.org/guatemala-2022/",
+          "https://allianceforcoffeeexcellence.org/guatemala-2023/",
+          "https://allianceforcoffeeexcellence.org/honduras-2021/",
+          "https://allianceforcoffeeexcellence.org/honduras-2022/",
+          "https://allianceforcoffeeexcellence.org/honduras-2023/",
+          "https://allianceforcoffeeexcellence.org/indonesia-2021/",
+          "https://allianceforcoffeeexcellence.org/mexico-2021/",
+          "https://allianceforcoffeeexcellence.org/mexico-2022/",
+          "https://allianceforcoffeeexcellence.org/mexico-2023/",
+          "https://allianceforcoffeeexcellence.org/nicaragua-2021/",
+          "https://allianceforcoffeeexcellence.org/nicaragua-2022/",
+          "https://allianceforcoffeeexcellence.org/nicaragua-2023/",
+          "https://allianceforcoffeeexcellence.org/peru-2021/",
+          "https://allianceforcoffeeexcellence.org/thailand-2023/"
+        ],
+        [
+          "Coffee terminology. Cup of Excellence about page, National Coffee Association, Sweet Maria’s Coffee Library and Barista Hustle. Definitions, no use of reviews or tasting notes.",
+          "https://www.cupofexcellence.org/about/",
+          "https://www.aboutcoffee.org/beans/processes/",
+          "https://www.aboutcoffee.org/beans/roasts/",
+          "https://library.sweetmarias.com/wet-hulled/",
+          "https://library.sweetmarias.com/pulp-natural/",
+          "https://www.baristahustle.com/blog/coffee-extraction-and-how-to-taste-it/",
+          "https://www.ncausa.org/About-Coffee/10-Steps-from-Seed-to-Cup"
+        ]
+      ]
+    },
+    {
+      "id": [
+        131501,
+        132500
+      ],
+      "sources": [
+        [
+          "Daniel Silalahi, Indonesia Daily Weather: 31 Cities since 2000, version 77 (2026-12-29). Daily maximum wind speed and gust at 10 m in km/h. Values compared to version 76 through 2025, converted, grouped and analyzed for selected months. Modified data under CC BY 4.0.",
+          "https://www.kaggle.com/datasets/danielaijdkx/indonesia-daily-weather-31-cities/versions/77",
+          "https://www.kaggle.com/datasets/danielaijdkx/indonesia-daily-weather-31-cities/versions/76",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ],
+        [
+          "Open-Meteo Historical Weather API, ECMWF. Contains modified Copernicus Climate Change Service information. Neither the European Commission nor ECMWF is responsible for any use that may be made of the Copernicus information or data it contains. Model estimates at city coordinates.",
+          "https://open-meteo.com/en/docs/historical-weather-api",
+          "https://open-meteo.com/en/licence",
+          "https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels?tab=overview"
+        ],
+        [
+          "Met Office and NIST, definition of gusts, center of distributions, length and time units. All reference thresholds and calendar partitions are editorial calculations.",
+          "https://www.metoffice.gov.uk/weather/guides/observations/how-we-measure-wind",
+          "https://www.itl.nist.gov/div898/handbook/eda/section3/eda351.htm",
+          "https://www.nist.gov/pml/owm/si-units-length",
+          "https://www.nist.gov/pml/owm/si-units-time"
+        ]
+      ]
+    },
+    {
+      "id": [
+        132501,
+        133500
+      ],
+      "sources": [
+        [
+          "OpenStax University Physics III, Thin Lenses (LibreTexts) and The Physics Classroom, Mathematics of Lenses. Original thin-lens model for a symmetric lens and circular aperture. Geometrical blur, distances from lens, no claims for a specific product.",
+          "https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_(OpenStax)/University_Physics_III_-_Optics_and_Modern_Physics_(OpenStax)/02%3A_Geometric_Optics_and_Image_Formation/2.05%3A_Thin_Lenses",
+          "https://www.physicsclassroom.com/class/refrn/Lesson-5/The-Mathematics-of-Lenses"
+        ],
+        [
+          "Cambridge in Colour, Understanding Depth of Field, Hyperfocal Distance, Diffraction and Camera Exposure. Edmund Optics, Depth of Field. All scene dimensions and blur tolerances are hypothetical exercises.",
+          "https://www.cambridgeincolour.com/tutorials/depth-of-field.htm",
+          "https://www.cambridgeincolour.com/tutorials/hyperfocal-distance.htm",
+          "https://www.cambridgeincolour.com/tutorials/diffraction-photography.htm",
+          "https://www.cambridgeincolour.com/tutorials/camera-exposure.htm",
+          "https://www.edmundoptics.com/knowledge-center/application-notes/imaging/depth-of-field-and-depth-of-focus/"
+        ]
+      ]
     }
   ]
 }
