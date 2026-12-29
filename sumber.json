@@ -1238,6 +1238,91 @@
           "https://kaikki.org/dictionary/Korean/"
         ]
       ]
+    },
+    {
+      "id": [
+        125001,
+        126000
+      ],
+      "sources": [
+        [
+          "Lichess chess-openings. ECO classification and PGN sequences, CC0. Editions compared by exact ECO and PGN, cross-referenced with the Kaggle snapshot by Chris Akiki (2026-01-05). Family names localized. Independent diagram reconstruction, reply examples and counts.",
+          "https://github.com/lichess-org/chess-openings",
+          "https://www.kaggle.com/datasets/lichess/chess-openings",
+          "https://doi.org/10.5281/zenodo.19608774",
+          "https://creativecommons.org/publicdomain/zero/1.0/"
+        ],
+        [
+          "Standard Algebraic Notation, section 8.2.3 in PGN Specification and Implementation Guide, Steven J. Edwards. Learning resources for openings, center and coordinates. Legal move enumeration checked with python-chess and chess.js.",
+          "https://www.saremba.de/chessgml/standards/pgn/pgn-complete.htm",
+          "https://www.chess.com/terms/chess-notation",
+          "https://www.chess.com/terms/chess-openings",
+          "https://www.chess.com/terms/chess-center",
+          "https://lichess.org/learn",
+          "https://python-chess.readthedocs.io/en/latest/core.html",
+          "https://github.com/jhlywa/chess.js"
+        ]
+      ]
+    },
+    {
+      "id": [
+        126001,
+        127000
+      ],
+      "sources": [
+        [
+          "Daniel Silalahi, Indonesia Air Quality (hourly PM2.5 and other fields). Kaggle snapshot 2026-12-29 UTC, 31 city reference points. Open-Meteo Air Quality API, CC BY 4.0. Local daily and clock-hour means, concentration profiles and diagrams recalculated. Only complete months with positive fine concentrations not exceeding PM10, with PM10 below 250 µg/m³ in the chosen snapshot, unique daily and time-of-day profile extrema, unique seven-day fine-particle mean extrema, daily fine-particle range >= 1 µg/m³. This choice of varied worked examples is not a representative sample of Indonesia.",
+          "https://www.kaggle.com/datasets/danielaijdkx/indonesia-air-quality-hourly-pm25",
+          "https://open-meteo.com/en/docs/air-quality-api",
+          "https://open-meteo.com/en/terms",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ],
+        [
+          "Contains modified Copernicus Atmosphere Monitoring Service Information 2022–2026. CAMS global atmospheric composition forecasts. ECMWF / Copernicus Atmosphere Monitoring Service. DOI 10.24381/04a0b097. Neither the European Commission nor ECMWF is responsible for any use that may be made of this information. Open-Meteo credits CAMS ENSEMBLE providers for its European product separately. Indonesian data refer to the global model.",
+          "https://ads.atmosphere.copernicus.eu/datasets/cams-global-atmospheric-composition-forecasts",
+          "https://atmosphere.copernicus.eu/global-forecast-plots",
+          "https://atmosphere.copernicus.eu/air-quality",
+          "https://atmosphere.copernicus.eu/about-cams",
+          "https://doi.org/10.24381/04a0b097"
+        ],
+        [
+          "US EPA. Particulate Matter (PM) Basics. NIST SI mass, prefixes and statistical methods. Definitions and calculation methods only.",
+          "https://www.epa.gov/pm-pollution/particulate-matter-pm-basics",
+          "https://www.nist.gov/pml/owm/si-units-mass",
+          "https://www.nist.gov/pml/owm/si-prefixes",
+          "https://www.itl.nist.gov/div898/handbook/eda/section3/eda351.htm"
+        ]
+      ]
+    },
+    {
+      "id": [
+        127001,
+        127500
+      ],
+      "sources": [
+        [
+          "Ebaach, 2025 Pro Tennis Matches and Grand Slam Point Data, TennisLayer sample exported on Kaggle. CC BY 4.0. Player names reconciled to draw spellings. Winner-first order. Per-point scores, serves, sets, runs and comparisons recalculated. No extrapolation to other matches.",
+          "https://www.kaggle.com/datasets/ebaach/2025-pro-tennis-matches-and-grand-slam-pbp",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ],
+        [
+          "Independent result checks against eight 2025 Grand Slam singles draws. Names, round and final score, including tie-breaks. Statistical facts checked, text and diagrams original.",
+          "https://en.wikipedia.org/wiki/2025_Australian_Open_–_Men%27s_singles",
+          "https://en.wikipedia.org/wiki/2025_Australian_Open_–_Women%27s_singles",
+          "https://en.wikipedia.org/wiki/2025_French_Open_–_Men%27s_singles",
+          "https://en.wikipedia.org/wiki/2025_French_Open_–_Women%27s_singles",
+          "https://en.wikipedia.org/wiki/2025_Wimbledon_Championships_–_Men%27s_singles",
+          "https://en.wikipedia.org/wiki/2025_Wimbledon_Championships_–_Women%27s_singles",
+          "https://en.wikipedia.org/wiki/2025_US_Open_–_Men%27s_singles",
+          "https://en.wikipedia.org/wiki/2025_US_Open_–_Women%27s_singles"
+        ],
+        [
+          "USTA. Tennis scoring and terms. Official tournament information. Point data checked against final set scores and service order throughout.",
+          "https://www.usta.com/en/home/improve/tips-and-instruction/national/tennis-scoring-rules.html",
+          "https://www.usopen.org/en_US/visit/beginners_guide_to_tennis_scoring.html",
+          "https://www.rolandgarros.com/en-us/results/SM"
+        ]
+      ]
     }
   ]
 }
