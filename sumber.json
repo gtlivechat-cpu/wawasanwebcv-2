@@ -1931,6 +1931,78 @@
           "https://mathworld.wolfram.com/GreatestCommonDivisor.html"
         ]
       ]
+    },
+    {
+      "id": [
+        148501,
+        149000
+      ],
+      "sources": [
+        [
+          "Historic Tour De France Dataset, RasmusFiskerBang (ralle360), version 1. Distances in kilometres from stages_TDF.csv. Also compared with jaminliu, Tour de France Historical Tour 2018, version 4. Both CC0. These archives may share earlier sources. We selected paired stages and computed new distance, time and sensitivity comparisons.",
+          "https://www.kaggle.com/datasets/ralle360/historic-tour-de-france-dataset",
+          "https://www.kaggle.com/datasets/jaminliu/tour-de-france-historical-tour-2018",
+          "https://creativecommons.org/publicdomain/zero/1.0/"
+        ],
+        [
+          "Cross-check of distances with Mansi Aggarwal, Tour de France Complete Dataset 1903–2026, version 1, tdf_stage_results_1903_2025.csv, CC BY 4.0. Both series acknowledge Wikipedia contributors. Stage numbers, dates and endpoint labels checked against the annual Stages panel in the official Tour de France archive. No elapsed times or race results reproduced.",
+          "https://www.kaggle.com/datasets/mansiaggarwal88/tour-de-france-complete-dataset-19032026",
+          "https://creativecommons.org/licenses/by/4.0/",
+          "https://www.letour.fr/en/history",
+          "https://en.wikipedia.org/wiki/Tour_de_France"
+        ],
+        [
+          "NIST, SI units of length and time. All speeds and elapsed times in the examples are hypothetical. No geographical map or athlete performance is inferred.",
+          "https://www.nist.gov/pml/owm/si-units-length",
+          "https://www.nist.gov/pml/owm/si-units-time"
+        ]
+      ]
+    },
+    {
+      "id": [
+        149001,
+        149500
+      ],
+      "sources": [
+        [
+          "Original classroom exercises. Each of the 500 named items has a hypothetical set of three pack sizes, stock limits and prices in Indonesian rupiah. These are arithmetic examples. No store data, commercial quotes, retail availability or portion recommendations. Two independent calculations checked every solution."
+        ],
+        [
+          "General arithmetic and mathematical background. Maths Is Fun, Unit Price. Google OR-Tools documentation, Integer Optimization and Solving a MIP Problem. Calculations here use bounded enumeration.",
+          "https://www.mathsisfun.com/measure/unit-price.html",
+          "https://developers.google.com/optimization/mip",
+          "https://developers.google.com/optimization/mip/mip_example"
+        ],
+        [
+          "NIST, SI Units of mass and volume. Quantities in grams, millilitres or counts of identical units.",
+          "https://www.nist.gov/pml/owm/si-units-mass",
+          "https://www.nist.gov/pml/owm/si-units-volume"
+        ]
+      ]
+    },
+    {
+      "id": [
+        149501,
+        150000
+      ],
+      "sources": [
+        [
+          "Original interactive geometric studies. 500 pairs use 1,000 different combinations of point count and step size. Segments join equally spaced points on ideal circles. Results do not include knots, thickness or wrap allowance. Pairwise intersections, cycles and distances checked independently from the coordinates."
+        ],
+        [
+          "Eric W. Weisstein, MathWorld, A Wolfram Resource. Star Polygon, Polygram, Greatest Common Divisor and Chord. General definitions and geometry.",
+          "https://mathworld.wolfram.com/StarPolygon.html",
+          "https://mathworld.wolfram.com/Polygram.html",
+          "https://mathworld.wolfram.com/GreatestCommonDivisor.html",
+          "https://mathworld.wolfram.com/Chord.html"
+        ],
+        [
+          "Maths Is Fun, Circle and Circle Sector and Segment. Wolfram MathWorld, Sagitta. Background on arcs, chords and the geometry between chords and the circle.",
+          "https://www.mathsisfun.com/geometry/circle-sector-segment.html",
+          "https://www.mathsisfun.com/geometry/circle.html",
+          "https://mathworld.wolfram.com/Sagitta.html"
+        ]
+      ]
     }
   ]
 }
