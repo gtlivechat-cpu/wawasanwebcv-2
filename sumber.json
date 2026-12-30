@@ -1,6 +1,6 @@
 {
   "volume": 2,
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "info": {
     "id": "Seleksi, perhitungan dan adaptasi lima bahasa. Sumber setiap artikel tercantum dalam bagian metode. Data .bin berisi empat bita panjang JSON tanpa kompresi (big-endian), disusul JSON UTF-8 terkompresi zlib.",
     "en": "Selection, calculations and adaptation in five languages. Each article cites its sources in the methods section. Each .bin file contains a four-byte big-endian length for the uncompressed JSON followed by zlib-compressed UTF-8 JSON.",
@@ -1515,6 +1515,90 @@
           "https://www.cambridgeincolour.com/tutorials/diffraction-photography.htm",
           "https://www.cambridgeincolour.com/tutorials/camera-exposure.htm",
           "https://www.edmundoptics.com/knowledge-center/application-notes/imaging/depth-of-field-and-depth-of-focus/"
+        ]
+      ]
+    },
+    {
+      "id": [
+        133501,
+        134500
+      ],
+      "sources": [
+        [
+          "KaKa (kacpergregorowicz), Men’s Volleyball PlusLiga, 2008–2023, CC0. Team statistics matched to the league’s historical fixture pages by date, teams and set results.",
+          "https://www.kaggle.com/datasets/kacpergregorowicz/-mens-volleyball-plusliga-20082022",
+          "https://www.tauronliga.pl/games/tour/41.html",
+          "https://www.tauronliga.pl/games/tour/38.html",
+          "https://www.tauronliga.pl/games/tour/35.html",
+          "https://www.tauronliga.pl/games/tour/32.html",
+          "https://www.tauronliga.pl/games/tour/29.html",
+          "https://www.tauronliga.pl/games/tour/27.html",
+          "https://www.tauronliga.pl/games/tour/25.html",
+          "https://www.tauronliga.pl/games/tour/23.html",
+          "https://www.tauronliga.pl/games/tour/21.html",
+          "https://www.tauronliga.pl/games/tour/19.html",
+          "https://www.tauronliga.pl/games/tour/17.html",
+          "https://www.tauronliga.pl/games/tour/15.html",
+          "https://www.tauronliga.pl/games/tour/13.html",
+          "https://www.tauronliga.pl/games/tour/11.html",
+          "https://www.tauronliga.pl/games/tour/9.html"
+        ]
+      ]
+    },
+    {
+      "id": [
+        134501,
+        135000
+      ],
+      "sources": [
+        [
+          "Original number sets, mathematical variants, guided solutions and comparisons. Positive intermediate values with exact rational arithmetic. Independently verified using integer pairs and full enumeration."
+        ],
+        [
+          "Rational numbers and arithmetic, mathematical background. Wolfram MathWorld.",
+          "https://mathworld.wolfram.com/RationalNumber.html",
+          "https://mathworld.wolfram.com/Fraction.html",
+          "https://mathworld.wolfram.com/Arithmetic.html"
+        ]
+      ]
+    },
+    {
+      "id": [
+        135001,
+        135500
+      ],
+      "sources": [
+        [
+          "Original 21 by 21 counted cross stitch charts, four-color palettes, repeat layouts, and calculated dimensions. Full crosses over one square. No imported patterns or photos."
+        ],
+        [
+          "DMC, Explore Cross Stitch, fabric count and tools. Yarn Tree, Cross Stitch Calculator. NIST, SI Units – Length, 1 inch = 25.4 mm.",
+          "https://www.dmc.com/US/en/explore-cross-stitch",
+          "https://www.yarntree.com/java/xstitchcal.htm",
+          "https://www.nist.gov/pml/owm/si-units-length"
+        ]
+      ]
+    },
+    {
+      "id": [
+        135501,
+        136500
+      ],
+      "sources": [
+        [
+          "MLIT National Land Numerical Information (国土数値情報), S12 station passenger data (FY2024, S12-25) and N02 Railway. CC BY 4.0. Modified by selecting 14-year records, matching names, calculating annual changes, baselines, moving averages and ranges. Values from S12 checked against the station-year CSV. Method of counting passengers varies by operator.",
+          "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-S12-2024.html",
+          "https://nlftp.mlit.go.jp/ksj/gml/data/S12/S12-25/S12-25_GML.zip",
+          "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N02-2025.html",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ],
+        [
+          "SBDN, Japan Railway Stations & Daily Passengers 2011–2024, CC BY 4.0. Selected and compared by station and operator. Names in Latin script from GeoNames JP based on station name and proximity, -eki suffix removed. GeoNames CC BY 4.0.",
+          "https://www.kaggle.com/datasets/sbdn1234/japan-railway-stations-and-passengers-2011-2023",
+          "https://download.geonames.org/export/dump/JP.zip",
+          "https://download.geonames.org/export/dump/readme.txt",
+          "https://www.geonames.org/",
+          "https://creativecommons.org/licenses/by/4.0/"
         ]
       ]
     }
