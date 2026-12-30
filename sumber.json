@@ -1755,6 +1755,81 @@
           "Original 6 × 6 rectangular garden layouts. Simulated square grid dimensions. Eight area clues with exactly one full solution confirmed by exhaustive rectangular cover search. Equivalent solutions under rotation and reflection excluded. Internal lines counted once. No images or plans from external sources."
         ]
       ]
+    },
+    {
+      "id": [
+        142501,
+        143500
+      ],
+      "sources": [
+        [
+          "NHL. Regular seasons 2023–24 and 2024–25. NHL Gamecenter scores by date, game ID in each text, shots on goal, goal times in seconds and scoring strength. Final score and club names checked against both club schedules. Regulation finishes only. No logos, photographs or video.",
+          "https://www.nhl.com/schedule",
+          "https://www.nhl.com/scores/2023-10-11",
+          "https://www.nhl.com/scores/2025-04-17"
+        ],
+        [
+          "NHL glossary for shots and scoring conventions. Elapsed lead durations and gaps are original calculations from published whole seconds, not tracking measurements. A shootout is not part of any selected game.",
+          "https://www.nhl.com/info/hockey-glossary",
+          "https://www.nhl.com/stats/glossary"
+        ]
+      ]
+    },
+    {
+      "id": [
+        143501,
+        144500
+      ],
+      "sources": [
+        [
+          "Original 11 × 11 word searches drawn from 6000 distinct normalized place names. Spelling and locality codes in pradanaadn, Data Wilayah Administrasi Indonesia, 2026-07-03 files (CC0). Uppercase and spaces retained in reference list. No boundaries or current status inferred from this archive.",
+          "https://www.kaggle.com/datasets/pradanaadn/data-wilayah-administrasi-indonesia",
+          "https://creativecommons.org/publicdomain/zero/1.0/"
+        ],
+        [
+          "Independent spelling and grouping check with anggagewor, Data Wilayah Republic Indonesia, 16 October 2016 snapshot of the BPS MFD/MBS names. Uses the matching archived province, regency or city, district, and local name fields. Puzzle coordinates and fillers are invented.",
+          "https://www.kaggle.com/datasets/anggagewor/data-wilayah-republic-indonesia",
+          "https://sig.bps.go.id/"
+        ]
+      ]
+    },
+    {
+      "id": [
+        144501,
+        145000
+      ],
+      "sources": [
+        [
+          "Microsoft Learn, WAVEFORMATEX and WAVEFORMATEXTENSIBLE. Bytes per frame for PCM and sample container sizes. NIST binary prefixes.",
+          "https://learn.microsoft.com/en-us/windows/win32/api/mmreg/ns-mmreg-waveformatex",
+          "https://learn.microsoft.com/en-us/windows/win32/api/mmreg/ns-mmreg-waveformatextensible",
+          "https://physics.nist.gov/cuu/Units/binary.html"
+        ],
+        [
+          "McGill University, MMSP, WAVE audio format. MDN, Digital audio concepts. Numerical exercises use invented session durations, channel counts and an explicit allowance for packed integer PCM samples only. No sound files, metadata or filesystem overhead included.",
+          "https://www.mmsp.ece.mcgill.ca/Documents/AudioFormats/WAVE/WAVE.html",
+          "https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Audio_concepts"
+        ]
+      ]
+    },
+    {
+      "id": [
+        145001,
+        145500
+      ],
+      "sources": [
+        [
+          "King Arthur Baking, Baker’s Percentage, Hydration in bread dough and Salt. British Columbia Cook Articulation Committee, Basic Kitchen and Food Service Management, Convert and Adjust Recipes and Formulas. Ratios measured against total flour mass.",
+          "https://www.kingarthurbaking.com/pro/reference/bakers-percentage",
+          "https://www.kingarthurbaking.com/blog/2023/01/11/bread-hydration",
+          "https://www.kingarthurbaking.com/pro/reference/salt",
+          "https://opentextbc.ca/basickitchenandfoodservicemanagement/chapter/convert-and-adjust-recipes-and-formulas/"
+        ],
+        [
+          "Original mathematical exercises with two simulated flour and water blends, oil and salt. Calculations concern weighed input masses only. No baking directions, safety predictions or yields after heating. FDA, Handling Flour Safely.",
+          "https://www.fda.gov/food/buy-store-serve-safe-food/handling-flour-safely-what-you-need-know"
+        ]
+      ]
     }
   ]
 }
