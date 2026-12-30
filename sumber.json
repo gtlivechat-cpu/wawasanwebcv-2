@@ -1601,6 +1601,95 @@
           "https://creativecommons.org/licenses/by/4.0/"
         ]
       ]
+    },
+    {
+      "id": [
+        136501,
+        137000
+      ],
+      "sources": [
+        [
+          "kaitoland, F1 pit stops, built 2026-10-04, derived from F1DB v2026.15.1 (CC BY 4.0). Changes: sample of seven drivers per selected race, first records only, harmonized names, durations in milliseconds, paired comparisons, rank and distribution analysis. No affiliation or endorsement.",
+          "https://github.com/f1db/f1db/releases/tag/v2026.15.1",
+          "https://www.kaggle.com/datasets/kaitoland/f1-pit-stops",
+          "https://raw.githubusercontent.com/f1db/f1db/v2026.15.1/LICENSE",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ],
+        [
+          "Names, laps, elapsed times and stop indices cross-checked against Debashish311601, Formula 1 Official Data 1950–2022, pitstops.csv (CC0). The race archive gives elapsed stop records without isolating stationary service.",
+          "https://www.kaggle.com/datasets/debashish311601/formula-1-official-data-19502022",
+          "https://www.formula1.com/en/results/2022/races"
+        ]
+      ]
+    },
+    {
+      "id": [
+        137001,
+        138000
+      ],
+      "sources": [
+        [
+          "Daniel Silalahi, Indonesia Daily Weather: 31 Cities since 2000, versions 76 and 77. Shortwave radiation sum in MJ/m² and FAO reference evapotranspiration in mm. Changes include selection of months and daily comparisons, conversion, aggregation and illustrative area calculations (CC BY 4.0).",
+          "https://www.kaggle.com/datasets/danielaijdkx/indonesia-daily-weather-31-cities/versions/77",
+          "https://www.kaggle.com/datasets/danielaijdkx/indonesia-daily-weather-31-cities/versions/76",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ],
+        [
+          "Open-Meteo Historical Weather API, ECMWF. Model estimates at the listed city coordinates. Contains modified Copernicus Climate Change Service information. Neither the European Commission nor ECMWF is responsible for any use that may be made of the Copernicus information or data it contains.",
+          "https://open-meteo.com/en/docs/historical-weather-api",
+          "https://open-meteo.com/en/licence",
+          "https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels?tab=overview"
+        ],
+        [
+          "R. G. Allen, L. S. Pereira, D. Raes and M. Smith. FAO Irrigation and Drainage Paper 56. Chapters 1 and 2 on reference evapotranspiration, the hypothetical grass surface, units and drivers. Areas, day groups and comparison windows in these articles are illustrative.",
+          "https://www.fao.org/4/X0490E/x0490e04.htm",
+          "https://www.fao.org/4/X0490E/x0490e06.htm"
+        ]
+      ]
+    },
+    {
+      "id": [
+        138001,
+        139000
+      ],
+      "sources": [
+        [
+          "NASA/JPL Center for Near-Earth Object Studies (CNEOS), Fireball and Bolide Data API v1.2, snapshot through 2025. U.S. Government sensor data provided for public release. CNEOS does not independently verify these events. Values can change. 1,000 dates with records in 1990–2025, picking the greatest tabulated radiated energy per GMT date, not an exhaustive census. Converted units, comparison windows, entry speed magnitudes calculated from the three documented vector components (not the legacy scalar), and counts are editorial calculations.",
+          "https://ssd-api.jpl.nasa.gov/fireball.api?date-max=2025-12-31",
+          "https://ssd-api.jpl.nasa.gov/fireball.api?vel-comp=true",
+          "https://ssd-api.jpl.nasa.gov/doc/fireball.html",
+          "https://cneos.jpl.nasa.gov/fireballs/",
+          "https://cneos.jpl.nasa.gov/fireballs/intro.html"
+        ],
+        [
+          "NASA/JPL CNEOS, fireball light curve text data where identified by timestamp. Repeated timestamps with identical samples collapsed. Diagrams show normalized maxima for equal groups of sample indices and do not reconstruct the flight. Peter G. Brown et al., Nature 420 (2002), as cited by CNEOS on the distinction between radiated and estimated impact energy.",
+          "https://cneos.jpl.nasa.gov/fireballs/lc/",
+          "https://cneos.jpl.nasa.gov/fireballs/lc/lc_files.json",
+          "https://cneos.jpl.nasa.gov/fireballs/notes.html"
+        ],
+        [
+          "NASA Science, meteors and meteorites. SI unit prefixes from BIPM. No endorsement by NASA or JPL.",
+          "https://science.nasa.gov/solar-system/meteors-meteorites/facts/",
+          "https://www.bipm.org/en/measurement-units/si-prefixes"
+        ]
+      ]
+    },
+    {
+      "id": [
+        139001,
+        139500
+      ],
+      "sources": [
+        [
+          "Original open-tray design exercises and simulated dimensions. Flat rectangles in a specified arrangement. Constraints on margins, stack height and cuts in whole millimetres. Every integer cut checked independently. Zero material thickness and no fasteners in the model."
+        ],
+        [
+          "OpenStax, Calculus Volume 1, section 4.7, general background on optimization. Math Is Fun, Cuboids and NIST SI units, volume. The design problems and numbers are original.",
+          "https://openstax.org/books/calculus-volume-1/pages/4-7-applied-optimization-problems",
+          "https://www.mathsisfun.com/geometry/cuboids-rectangular-prisms.html",
+          "https://www.nist.gov/pml/owm/si-units-volume"
+        ]
+      ]
     }
   ]
 }
