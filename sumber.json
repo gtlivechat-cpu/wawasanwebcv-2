@@ -1830,6 +1830,107 @@
           "https://www.fda.gov/food/buy-store-serve-safe-food/handling-flour-safely-what-you-need-know"
         ]
       ]
+    },
+    {
+      "id": [
+        145501,
+        146500
+      ],
+      "sources": [
+        [
+          "Adaptation of selected rows in OpenNGC by Mattia Verga, CC BY-SA 4.0. Source and adapted galaxy data including derived frame measurements under the same licence. Revision d839b002484f4de9b3c3ead060df2bf12bc1e072. Filtered for type G, axes and angle from HyperLEDA. Added centred ellipse calculations and hypothetical frame, angles and dimensions. No warranty or endorsement.",
+          "https://raw.githubusercontent.com/mattiaverga/OpenNGC/d839b002484f4de9b3c3ead060df2bf12bc1e072/database_files/NGC.csv",
+          "https://creativecommons.org/licenses/by-sa/4.0/",
+          "https://github.com/mattiaverga/OpenNGC"
+        ],
+        [
+          "OpenNGC file guide and sources. We acknowledge the usage of the HyperLeda database. This research has made use of the NASA/IPAC Extragalactic Database (NED) which is operated by the Jet Propulsion Laboratory, California Institute of Technology, under contract with the National Aeronautics and Space Administration.",
+          "https://raw.githubusercontent.com/mattiaverga/OpenNGC/d839b002484f4de9b3c3ead060df2bf12bc1e072/README.md",
+          "https://raw.githubusercontent.com/mattiaverga/OpenNGC/d839b002484f4de9b3c3ead060df2bf12bc1e072/NGC_guide.txt",
+          "https://leda.univ-lyon1.fr/",
+          "https://ned.ipac.caltech.edu/"
+        ],
+        [
+          "Position angle convention. Constellation designations based on IAU Latin names.",
+          "https://docs.astropy.org/en/stable/api/astropy.coordinates.position_angle.html",
+          "https://raw.githubusercontent.com/astropy/astropy/main/astropy/coordinates/data/constellation_names.dat"
+        ]
+      ]
+    },
+    {
+      "id": [
+        146501,
+        147500
+      ],
+      "sources": [
+        [
+          "Daniel Silalahi, Indonesia Daily Weather: 31 Cities since 2000, versions 76 and 77. Selected pairs of city points and calendar months. Daily minimum, mean and maximum air temperature at 2 m, converted, grouped and compared. Modified data under CC BY 4.0.",
+          "https://www.kaggle.com/datasets/danielaijdkx/indonesia-daily-weather-31-cities/versions/77",
+          "https://www.kaggle.com/datasets/danielaijdkx/indonesia-daily-weather-31-cities/versions/76",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ],
+        [
+          "Open-Meteo Historical Weather API, ECMWF. Contains modified Copernicus Climate Change Service information. Neither the European Commission nor ECMWF is responsible for any use that may be made of the Copernicus information or data it contains. Calendar dates paired as given in the archive.",
+          "https://open-meteo.com/en/docs/historical-weather-api",
+          "https://open-meteo.com/en/licence",
+          "https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels?tab=overview"
+        ],
+        [
+          "Climdex DTR, ETR. Daily temperature ranges averaged over the month and range of monthly extremes. The interval intersections, gaps, sliding windows and rank comparisons are educational calculations over archived model output.",
+          "https://www.climdex.org/learn/indices/"
+        ]
+      ]
+    },
+    {
+      "id": [
+        147501,
+        148000
+      ],
+      "sources": [
+        [
+          "Italian form selection based on verb-data by Ian Hamlin and contributors, from English Wiktionary contributors, CC BY-SA 3.0. Revision 219257391a0e72250c472ce1559bbc188c1b8d50. One spelling retained per person for three indicative tenses and the present conditional. Adapted form lists distributed under the same licence. Sentences and translations written for these exercises.",
+          "https://github.com/ian-hamlin/verb-data/tree/219257391a0e72250c472ce1559bbc188c1b8d50/json/italian",
+          "https://raw.githubusercontent.com/ian-hamlin/verb-data/master/README.md",
+          "https://en.wiktionary.org/wiki/Category:Italian_verbs",
+          "https://creativecommons.org/licenses/by-sa/3.0/"
+        ],
+        [
+          "Forms cross-checked against UniMorph Italian (CC BY-SA 3.0) and/or Verbecc 2.1.0. Vocabulary selection also checked for presence in the Italian FrequencyWords list compiled from OpenSubtitles by Hermit Dave. Frequency counts not reproduced.",
+          "https://raw.githubusercontent.com/unimorph/ita/master/README.md",
+          "https://raw.githubusercontent.com/unimorph/ita/master/ita",
+          "https://pypi.org/project/verbecc/2.1.0/",
+          "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/README.md",
+          "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/it/it_50k.txt",
+          "https://creativecommons.org/licenses/by-sa/4.0/"
+        ],
+        [
+          "Treccani, La grammatica italiana and Enciclopedia dell’Italiano. General reference on indicative, conditional, infinitive and personal pronouns.",
+          "https://www.treccani.it/enciclopedia/infinito_(La-grammatica-italiana)/",
+          "https://www.treccani.it/enciclopedia/indicativo-presente_(La-grammatica-italiana)/",
+          "https://www.treccani.it/enciclopedia/indicativo-imperfetto_(La-grammatica-italiana)/",
+          "https://www.treccani.it/enciclopedia/futuro_(Enciclopedia-dell%27Italiano)/",
+          "https://www.treccani.it/enciclopedia/condizionale_(La-grammatica-italiana)/",
+          "https://www.treccani.it/enciclopedia/pronomi-personali_(La-grammatica-italiana)/"
+        ]
+      ]
+    },
+    {
+      "id": [
+        148001,
+        148500
+      ],
+      "sources": [
+        [
+          "Original two-vessel simulations. A legal move fills a jug, empties a jug or pours to a boundary. The puzzle ends when either jug holds the specified volume. Shortest solutions and minimum input checked separately by graph search and a bounded dynamic program. No water or physical equipment needed."
+        ],
+        [
+          "General mathematical background. NIST Dictionary of Algorithms and Data Structures, breadth-first search. CP-Algorithms, breadth-first search and the Euclidean algorithm. Wolfram MathWorld, greatest common divisor.",
+          "https://xlinux.nist.gov/dads/HTML/breadthfirst.html",
+          "https://cp-algorithms.com/graph/breadth-first-search.html",
+          "https://cp-algorithms.com/algebra/euclid-algorithm.html",
+          "https://mathworld.wolfram.com/GreatestCommonDivisor.html"
+        ]
+      ]
     }
   ]
 }
