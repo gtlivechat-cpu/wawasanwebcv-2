@@ -1690,6 +1690,71 @@
           "https://www.nist.gov/pml/owm/si-units-volume"
         ]
       ]
+    },
+    {
+      "id": [
+        139501,
+        140500
+      ],
+      "sources": [
+        [
+          "(1999). World Glacier Inventory. G01130, Version 1. WGMS & National Snow and Ice Data Center (Comps.). Boulder, Colorado USA. National Snow and Ice Data Center. DOI 10.7265/N5/NSIDC-WGI-2012-02. Subset of 1,000 named records in wgi_feb2012.csv, identified by WGI_GLACIER_ID in each text. Accessed 2026-12-30.",
+          "https://doi.org/10.7265/N5/NSIDC-WGI-2012-02",
+          "https://nsidc.org/data/g01130/versions/1",
+          "https://noaadata.apps.nsidc.org/NOAA/G01130/wgi_feb2012.csv"
+        ],
+        [
+          "NSIDC. World Glacier Inventory user guide, v1, pp. 6–18. Elevation, horizontal area and flowline length. The map exercises, scale comparisons, and rectangular diagrams are derived here.",
+          "https://nsidc.org/sites/default/files/g01130-v001-userguide_1.pdf",
+          "https://nsidc.org/learn/parts-cryosphere/glaciers"
+        ]
+      ]
+    },
+    {
+      "id": [
+        140501,
+        141000
+      ],
+      "sources": [
+        [
+          "romanzdk, ITTF Table Tennis Player Rankings and Information, archived senior singles rankings (CC0). Selected January to December runs in the 2001–2017 data. Standings and point totals reproduced from the archive. IDs matched with the player index. Excludes rank 0.",
+          "https://www.kaggle.com/datasets/romanzdk/ittf-table-tennis-player-rankings-and-information"
+        ],
+        [
+          "Analysis based on 12 ranked records per player, one year each. Rank checked by counting higher scores, using players with positive ranks in the relevant list. The archive is historical. Changes in scores across different years are not compared."
+        ]
+      ]
+    },
+    {
+      "id": [
+        141001,
+        142000
+      ],
+      "sources": [
+        [
+          "IMA Commission on New Minerals, Nomenclature and Classification, The New IMA List of Minerals, November 2026 and May 2024. Names and ideal formulas, selected and compared. Attribution-ShareAlike 3.0 Unported for the cited lists and any adapted list data. Element counting and numerical exercises calculated here.",
+          "https://cnmnc.units.it/files/editor/IMA_Master_List_(2026-11).pdf",
+          "https://cnmnc.units.it/files/IMA_Master_List_(2024-05).pdf",
+          "https://creativecommons.org/licenses/by-sa/3.0/"
+        ],
+        [
+          "CIAAW, Abridged Standard Atomic Weights 2024, listed central values. OpenStax Chemistry 2e, sections 3.1 and 3.2, background on formula mass and percent composition.",
+          "https://www.ciaaw.org/abridged-atomic-weights.htm",
+          "https://openstax.org/books/chemistry-2e/pages/3-1-formula-mass-and-the-mole-concept",
+          "https://openstax.org/books/chemistry-2e/pages/3-2-determining-empirical-and-molecular-formulas"
+        ]
+      ]
+    },
+    {
+      "id": [
+        142001,
+        142500
+      ],
+      "sources": [
+        [
+          "Original 6 × 6 rectangular garden layouts. Simulated square grid dimensions. Eight area clues with exactly one full solution confirmed by exhaustive rectangular cover search. Equivalent solutions under rotation and reflection excluded. Internal lines counted once. No images or plans from external sources."
+        ]
+      ]
     }
   ]
 }
