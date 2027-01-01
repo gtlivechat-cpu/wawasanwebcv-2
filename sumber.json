@@ -1289,7 +1289,7 @@
           "US EPA. Particulate Matter (PM) Basics. NIST SI mass, prefixes and statistical methods. Definitions and calculation methods only.",
           "https://www.epa.gov/pm-pollution/particulate-matter-pm-basics",
           "https://www.nist.gov/pml/owm/si-units-mass",
-          "https://www.nist.gov/pml/owm/si-prefixes",
+          "https://www.nist.gov/pml/owm/metric-si-prefixes",
           "https://www.itl.nist.gov/div898/handbook/eda/section3/eda351.htm"
         ]
       ]
@@ -1478,8 +1478,8 @@
       "sources": [
         [
           "Daniel Silalahi, Indonesia Daily Weather: 31 Cities since 2000, version 77 (2026-12-29). Daily maximum wind speed and gust at 10 m in km/h. Values compared to version 76 through 2025, converted, grouped and analyzed for selected months. Modified data under CC BY 4.0.",
-          "https://www.kaggle.com/datasets/danielaijdkx/indonesia-daily-weather-31-cities/versions/77",
-          "https://www.kaggle.com/datasets/danielaijdkx/indonesia-daily-weather-31-cities/versions/76",
+          "https://www.kaggle.com/datasets/danielaijdkx/indonesia-daily-weather-31-cities",
+          "https://www.kaggle.com/api/v1/datasets/view/danielaijdkx/indonesia-daily-weather-31-cities",
           "https://creativecommons.org/licenses/by/4.0/"
         ],
         [
@@ -1630,8 +1630,8 @@
       "sources": [
         [
           "Daniel Silalahi, Indonesia Daily Weather: 31 Cities since 2000, versions 76 and 77. Shortwave radiation sum in MJ/m² and FAO reference evapotranspiration in mm. Changes include selection of months and daily comparisons, conversion, aggregation and illustrative area calculations (CC BY 4.0).",
-          "https://www.kaggle.com/datasets/danielaijdkx/indonesia-daily-weather-31-cities/versions/77",
-          "https://www.kaggle.com/datasets/danielaijdkx/indonesia-daily-weather-31-cities/versions/76",
+          "https://www.kaggle.com/datasets/danielaijdkx/indonesia-daily-weather-31-cities",
+          "https://www.kaggle.com/api/v1/datasets/view/danielaijdkx/indonesia-daily-weather-31-cities",
           "https://creativecommons.org/licenses/by/4.0/"
         ],
         [
@@ -1865,8 +1865,8 @@
       "sources": [
         [
           "Daniel Silalahi, Indonesia Daily Weather: 31 Cities since 2000, versions 76 and 77. Selected pairs of city points and calendar months. Daily minimum, mean and maximum air temperature at 2 m, converted, grouped and compared. Modified data under CC BY 4.0.",
-          "https://www.kaggle.com/datasets/danielaijdkx/indonesia-daily-weather-31-cities/versions/77",
-          "https://www.kaggle.com/datasets/danielaijdkx/indonesia-daily-weather-31-cities/versions/76",
+          "https://www.kaggle.com/datasets/danielaijdkx/indonesia-daily-weather-31-cities",
+          "https://www.kaggle.com/api/v1/datasets/view/danielaijdkx/indonesia-daily-weather-31-cities",
           "https://creativecommons.org/licenses/by/4.0/"
         ],
         [
